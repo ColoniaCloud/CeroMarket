@@ -25,6 +25,7 @@ import { ItalicFeatureClient as ItalicFeatureClient_e70f5e05f09f93e00b997edb1ef0
 import { SincronizarResenas as SincronizarResenas_5d36c9e2950c5aaa7341582c931e0caf } from '../../../components/SincronizarResenas'
 import { Icono as Icono_2b189cff2f516c9ad34ac76b0a56092d } from '../../../components/Icono'
 import { Logo as Logo_919492c8e60179286a0f183c0a5b652e } from '../../../components/Logo'
+import { VerContrasena as VerContrasena_1fbc5c83a965443db69f04ee74edbcdb } from '../../../components/VerContrasena'
 import { Creditos as Creditos_63303224493990c6f000249fc88a365c } from '../../../components/Creditos'
 import { CollectionCards as CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1 } from '@payloadcms/next/rsc'
 
@@ -57,6 +58,7 @@ export const importMap = {
   "/components/SincronizarResenas#SincronizarResenas": SincronizarResenas_5d36c9e2950c5aaa7341582c931e0caf,
   "/components/Icono#Icono": Icono_2b189cff2f516c9ad34ac76b0a56092d,
   "/components/Logo#Logo": Logo_919492c8e60179286a0f183c0a5b652e,
+  "/components/VerContrasena#VerContrasena": VerContrasena_1fbc5c83a965443db69f04ee74edbcdb,
   "/components/Creditos#Creditos": Creditos_63303224493990c6f000249fc88a365c,
   "@payloadcms/next/rsc#CollectionCards": CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1
 }

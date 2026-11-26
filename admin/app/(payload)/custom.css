@@ -113,3 +113,36 @@ h3 {
   border-top: 0;
   color: var(--cero-pizarra);
 }
+
+/* Ojo para mostrar u ocultar la contraseña en el ingreso
+   (components/VerContrasena.tsx). */
+.cero-con-ojo {
+  position: relative;
+}
+.cero-con-ojo input[name="password"] {
+  padding-right: 44px;
+}
+.cero-ver-contrasena {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--style-radius-s);
+  background: transparent;
+  color: var(--theme-elevation-500);
+  cursor: pointer;
+}
+.cero-ver-contrasena:hover {
+  color: var(--cero-pizarra);
+}
+.cero-ver-contrasena:focus-visible {
+  outline: 2px solid var(--cero-menta-tinta);
+  outline-offset: 1px;
+}

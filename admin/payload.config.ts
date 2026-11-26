@@ -32,7 +32,7 @@ export default buildConfig({
         Icon: "/components/Icono#Icono",
       },
       afterNavLinks: ["/components/Creditos#Creditos"],
-      afterLogin: ["/components/Creditos#Creditos"],
+      afterLogin: ["/components/VerContrasena#VerContrasena", "/components/Creditos#Creditos"],
     },
   },
   i18n: { supportedLanguages: { es }, fallbackLanguage: "es" },
