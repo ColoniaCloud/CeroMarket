@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import logo from "../assets/sitio/logo-claro.png";
+import coloniaCloud from "../assets/sitio/colonia-cloud-blanco.svg";
 import Icono from "./Icono.astro";
 import { ajustes, enlaceWhatsapp, mapaParaIncrustar } from "../lib/ajustes";
 
@@ -90,6 +91,15 @@ const contacto = [
     <div class="mt-16 flex flex-wrap items-end justify-between gap-6 text-sm text-blanco/70">
       <Image src={logo} alt="CERO Market" width={150} densities={[1, 1.25]} class="h-auto w-[150px]" />
       <p>© {new Date().getFullYear()} CERO Market · Montevideo, Uruguay</p>
+      <a
+        href="https://colonia.cloud"
+        target="_blank"
+        rel="noopener"
+        class="inline-flex items-center gap-2.5 transition-colors duration-200 hover:text-blanco"
+      >
+        <span class="text-xs">Developed by</span>
+        <Image src={coloniaCloud} alt="Colonia Cloud" width={102} class="h-auto w-[102px]" />
+      </a>
     </div>
   </div>
 </footer>

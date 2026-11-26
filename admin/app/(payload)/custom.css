@@ -81,3 +81,35 @@ h3 {
   font-weight: 700;
   letter-spacing: -0.01em;
 }
+
+/* Créditos al pie de la barra lateral y del ingreso. */
+.cero-creditos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 24px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--theme-elevation-100);
+  font-size: 11px;
+  line-height: 1;
+  color: var(--theme-elevation-500);
+}
+.cero-creditos img {
+  display: block;
+  height: 14px;
+  width: auto;
+}
+.cero-creditos a {
+  display: inline-flex;
+  opacity: 0.85;
+  transition: opacity 0.2s;
+}
+.cero-creditos a:hover {
+  opacity: 1;
+}
+.template-minimal .cero-creditos {
+  justify-content: center;
+  border-top: 0;
+  color: var(--cero-pizarra);
+}

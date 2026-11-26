@@ -31,6 +31,8 @@ export default buildConfig({
         Logo: "/components/Logo#Logo",
         Icon: "/components/Icono#Icono",
       },
+      afterNavLinks: ["/components/Creditos#Creditos"],
+      afterLogin: ["/components/Creditos#Creditos"],
     },
   },
   i18n: { supportedLanguages: { es }, fallbackLanguage: "es" },
